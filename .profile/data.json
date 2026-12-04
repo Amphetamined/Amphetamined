@@ -1,7 +1,7 @@
 {
- "key": "54f16429",
+ "key": "5eaf437c",
  "stars": 0,
- "contributions": 10,
+ "contributions": 8,
  "repos": 2,
  "followers": 0,
  "languages": [
@@ -55,12 +55,12 @@
     "today": false
    },
    {
-    "c": 1,
+    "c": 0,
     "day": 23,
     "today": false
    },
    {
-    "c": 1,
+    "c": 0,
     "day": 24,
     "today": false
    },
@@ -109,15 +109,19 @@
    {
     "c": 0,
     "day": 3,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 4,
     "today": true
    },
-   null,
    null
   ]
  ],
  "streak": {
   "current": 0,
-  "longest": 2
+  "longest": 1
  },
  "pins": [],
  "all": [
